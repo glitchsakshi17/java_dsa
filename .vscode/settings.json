@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "patterns",
+        "apnaclg/practice questions",
+        "apnaclg/classwork/sorting",
+        "apnaclg/classwork/loops",
+        "apnaclg/classwork/arrays",
+        "apnaclg/classwork/string"
+    ]
+}
